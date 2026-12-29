@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="not-tuition — Project Banner" />
+</p>
+
 # not-tuition — Gatsby & Firebase Web App
 
 ## Detailed Summary
